@@ -5,7 +5,7 @@ Step 1: Assign Interfaces
    4. The LAN interface to em1
    5. Press "enter" to skip optional interface
 
-Step 2: Set interface IP address
+Step 2: Set interface IP address for WAN
   1. Enter "2" to set ineterface IP addressess
   2. Enter "1" to pick the WAN interface
   3. Enter "n" to not use DHCP for the WAN IPv4 address
@@ -15,6 +15,7 @@ Step 2: Set interface IP address
   7. Skip through IPv6
   8. Enter "n" to not use http
 
+Step 3: Set interface IP address for LAN
   1. Enter "2" to set ineterface IP addressess
   2. Enter "2" to pick the LAN interface 
   3. Enter LAN IPv4 Address (10.0.5.2)
