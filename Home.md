@@ -13,7 +13,7 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assigning-IP-address-to-end-devices-in-packet-tracer">Assigning IP address to end devices in packet tracer</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-IPv4-settings-on-windows">Change IPv4 settings on windows</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-a-Wireless-Router-in-packet-tracer">Configure a Wireless Router in packet tracer</li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-an-interface-as-a-trunk-port">Configuring an interface as a trunk port</li>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
