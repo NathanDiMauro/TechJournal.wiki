@@ -22,12 +22,12 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-static-routes-in-Packet-Tracer">configuring static routes in Packet Tracer</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-VLANs-on-a-switch">Creating VLANs on a switch</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Delete-arpcache-(Command)">Delete apache (Command)</li>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-change-VM-adapter-from-NAT-to-Bridged">How to change VM adapter from NAT to Bridged</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-connect-Raspberry-Pi">How to connect Raspberry Pi</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-find-items-easier-on-wireshark">How to find items easier on wireshark</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-open-an-Admin-Command-Prompt">How to open an Admin Command Prompt</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-set-up-wireless-communication-for-a-laptop-in-packet-tracer-with-non-broadcasting-SSID">How to set up wireless communication for a laptop in packet tracer with non broadcasting SSID</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-turn-windows-firewall-off">How to turn windows firewall off</li>
    <li><a href=""></li>
    <li><a href=""></li>
 </ul>
