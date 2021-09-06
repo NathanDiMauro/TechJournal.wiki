@@ -14,8 +14,9 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-IPv4-settings-on-windows">Change IPv4 settings on windows</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-a-Wireless-Router-in-packet-tracer">Configure a Wireless Router in packet tracer</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-an-interface-as-a-trunk-port">Configuring an interface as a trunk port</li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-an-interface-as-an-Access-port">Configuring an interface as an Access port</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-interfaces-and-assigning-IP's-to-a-router-in-packet-tracer">configuring interfaces and assigning IP's to a router in packet tracer
+</li>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
