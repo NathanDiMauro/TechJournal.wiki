@@ -28,6 +28,11 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-open-an-Admin-Command-Prompt">How to open an Admin Command Prompt</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-set-up-wireless-communication-for-a-laptop-in-packet-tracer-with-non-broadcasting-SSID">How to set up wireless communication for a laptop in packet tracer with non broadcasting SSID</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/How-to-turn-windows-firewall-off">How to turn windows firewall off</li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/ipconfig-(command)">ipconfig (command)</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Issue-with-changing-pi-IP-address">Issue with changing pi IP address</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Packet-Tracer-Cables">Packet Tracer Cables</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-a-Windows-10-VM">Setting up a Windows 10 VM</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Show-all-info-about-ip-address-(Command)">Show all info about ip address (Command)</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Why-can't-I-ping-a-Pi">Why can't I ping a Pi</li>
    <li><a href=""></li>
 </ul>
