@@ -10,8 +10,8 @@ Sys 255
 Net 150
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assign-IP-to-eth0-(wired)-on-Raspberry-Pi">Assign IP to eth0 (wired) on Raspberry Pi</li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assigning-IP-address-to-end-devices-in-packet-tracer">Assigning IP address to end devices in packet tracer</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-IPv4-settigns-on-windows">Change IPv4 settings on windows</li>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
