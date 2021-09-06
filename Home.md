@@ -6,3 +6,8 @@ Sys 255
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-a-pfsense-firewall">Configure a pfsense firewall</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-a-New-Admin-User-in-Windows-10">Create a new admin user windows 10</li>
 </ul>
+
+Net 150
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assign-IP-to-eth0-(wired)-on-Raspberry-Pi">Assign IP to eth0 (wired) on Raspberry Pi</li>
+</ul>
