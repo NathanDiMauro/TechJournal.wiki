@@ -34,6 +34,7 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-a-Windows-10-VM">Setting up a Windows 10 VM</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Show-all-info-about-ip-address-(Command)">Show all info about ip address (Command)</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Why-can't-I-ping-a-Pi">Why can't I ping a Pi</li>
+
    <!-- Add new link template
      <li><a href=""></li> 
    -->
