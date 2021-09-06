@@ -17,9 +17,9 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-an-interface-as-an-Access-port">Configuring an interface as an Access port</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-interfaces-and-assigning-IP's-to-a-router-in-packet-tracer">configuring interfaces and assigning IP's to a router in packet tracer
 </li>
-   <li><a href=""></li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-RIPv2-on-Packet-Tracer">configuring RIPv2 on Packet Tracer</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-RIPv2-on-Packet-Tracer-(CLI)">configuring RIPv2 on Packet Tracer (CLI)</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-static-routes-in-Packet-Tracer">configuring static routes in Packet Tracer</li>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
