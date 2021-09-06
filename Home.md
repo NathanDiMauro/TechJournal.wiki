@@ -20,8 +20,8 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-RIPv2-on-Packet-Tracer">configuring RIPv2 on Packet Tracer</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-RIPv2-on-Packet-Tracer-(CLI)">configuring RIPv2 on Packet Tracer (CLI)</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/configuring-static-routes-in-Packet-Tracer">configuring static routes in Packet Tracer</li>
-   <li><a href=""></li>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-VLANs-on-a-switch">Creating VLANs on a switch</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Delete-arpcache-(Command)">Delete apache (Command)</li>
    <li><a href=""></li>
    <li><a href=""></li>
    <li><a href=""></li>
