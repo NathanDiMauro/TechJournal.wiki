@@ -5,8 +5,14 @@ Install
 4. Continue with defaults until conformation -> check the restart server option
 
 Promote
-1. Do this
-2. Then that
+1. Click on the flag icon
+2. Click the link to promote
+3. Click add new forest
+4. Add forest name (nate.local)
+5. Click Domain Controller Options enter DSRM password
+6. Continue until you can install
+7. Install
+
 
 
  
