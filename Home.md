@@ -1,15 +1,23 @@
 This is my Tech Journal to track everything I've done throughout my Cyber minor at Champlain College
 
-Sys 255
+ <!-- Add new link template
+     <li><a href=""></li> 
+   -->
+
+### Sys 255
+Lab 01
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-IPv4-settigns-on-windows">Change IP in Windows 10</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-a-pfsense-firewall">Configure a pfsense firewall</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-a-New-Admin-User-in-Windows-10">Create a new admin user windows 10</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-Computer-Name-in-Windows-10">Change Computer Name in Windows-10</li>
+</ul>
+Lab 02
+<ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Adding-ADDS-Role-in-Windows-Server">Adding ADDS Role in Windows Server</li> 
 </ul>
 
-Net 150
+### Net 150
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assign-IP-to-eth0-(wired)-on-Raspberry-Pi">Assign IP to eth0 (wired) on Raspberry Pi</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assigning-IP-address-to-end-devices-in-packet-tracer">Assigning IP address to end devices in packet tracer</li>
@@ -36,8 +44,4 @@ Net 150
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-a-Windows-10-VM">Setting up a Windows 10 VM</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Show-all-info-about-ip-address-(Command)">Show all info about ip address (Command)</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Why-can't-I-ping-a-Pi">Why can't I ping a Pi</li>
-
-   <!-- Add new link template
-     <li><a href=""></li> 
-   -->
 </ul>
