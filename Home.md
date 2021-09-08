@@ -14,7 +14,8 @@ Lab 01
 </ul>
 Lab 02
 <ul>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Adding-ADDS-Role-in-Windows-Server">Adding ADDS Role in Windows Server</li> 
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Adding-ADDS-Role-in-Windows-Server">Adding ADDS Role in Windows Server</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-a-DNS-record-to-Windows-ADD-server">Add a DNS record to Windows ADD server</li>  
 </ul>
 
 ### Net 150
