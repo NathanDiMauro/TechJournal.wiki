@@ -17,7 +17,7 @@ Lab 02
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Adding-ADDS-Role-in-Windows-Server">Adding ADDS Role in Windows Server</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-a-DNS-record-to-Windows-ADD-server">Add a DNS record to Windows ADD server</li>
     <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-Domain-Admin-user-to-windows-AD-sever">Add Domain Admin user to windows AD sever</li>    
-    <li><a href=""></li>   
+    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Join-AD-group-on-work-station">Join AD group on work station</li>   
 </ul>
 
 ### Net 150
