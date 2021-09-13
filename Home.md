@@ -21,6 +21,10 @@ Lab 02
 </ul>
 Lab 03
 <ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-a-network-connection-on-centOS-using-nmtui">Setting up a network connection on centOS using nmtui</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Changing-hostname-on-centOS-using-nmtui">Changing hostname on centOS using nmtui</li>
+   <li><a href=""></li>
+   <li><a href=""></li>
    <li><a href=""></li>
 </ul>
 
