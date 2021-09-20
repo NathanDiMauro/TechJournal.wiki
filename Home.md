@@ -28,7 +28,7 @@ Lab 03
 </ul>
 Lab 04
 <ul>
-   <li><a href=""></li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Secure-SSH-on-CentOS">Secure SSH on CentOS</li>
 </ul>
 
 ### Net 150
