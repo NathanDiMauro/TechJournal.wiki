@@ -30,6 +30,7 @@ Lab 04
 <ul>
    <li><a href=""></li>
 </ul>
+
 ### Net 150
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assign-IP-to-eth0-(wired)-on-Raspberry-Pi">Assign IP to eth0 (wired) on Raspberry Pi</li>
