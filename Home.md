@@ -32,6 +32,7 @@ Lab 04
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/install-DHCP-on-CentOS">Install DHCP on CentOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/3-DHCP-Principals">3 DHCP Principals</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-Firewall">Setting up DHCP on Firewall</li>
+<li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-windows-10">Setting up DHCP on Windows 10</li>
 </ul>
 
 ### Net 150
