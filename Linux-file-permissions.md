@@ -1,3 +1,9 @@
+### Adding a new user
+`useradd userName`
+
+### Setting user password
+`psswd userName`
+
 ### Adding a new group
 `groupadd groupName`
 
