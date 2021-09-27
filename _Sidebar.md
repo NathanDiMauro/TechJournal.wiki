@@ -26,5 +26,13 @@ Lab 04
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/install-DHCP-on-CentOS">Install DHCP on CentOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/3-DHCP-Principals">3 DHCP Principals</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-Firewall">Setting up DHCP on Firewall</li>
-<li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-windows-10">Setting up DHCP on Windows 10</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-windows-10">Setting up DHCP on Windows 10</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Linux-file-permissions">Linux File Permissions</li>
+</ul>
+Lab 05
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-Organizational-Units-in-Active-Directory">Creating Organizational Units in Active Directory</li>
+ <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Group-Policies-in-Active-Directory">Group Policies in Active Directory</li>
+ <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Removing-the-Recycle-Bin-in-windows-10-though-Group-Policies">Removing the Recycle Bin in windows 10 though Group Policies</li>
+ <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Disable-Last-Login-in-windows-10-through-Active-Directory">Disable Last Login in windows 10 through Active Directory</li>
 </ul>
