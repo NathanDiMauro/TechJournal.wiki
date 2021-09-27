@@ -1,0 +1,2 @@
+1. refer to [GP in AD](https://github.com/NathanDiMauro/TechJournal/wiki/Group-Policies-in-Active-Directory) for creating GP in AD
+2. user Configuration -> Policies -> Administrative Templates -> Desktop -> Remove Recycle Bin icon desktop
