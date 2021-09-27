@@ -1,0 +1,2 @@
+1. refer to [GP in AD](https://github.com/NathanDiMauro/TechJournal/wiki/Group-Policies-in-Active-Directory) for creating GP in AD
+2. Computer Configuration -> Policies -> Windows Settings -> Security Settings -> Local Policies -> Security Options -> Interactive logon: Don't display last signed-in
