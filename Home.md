@@ -42,13 +42,13 @@ Lab 05
  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Removing-the-Recycle-Bin-in-windows-10-though-Group-Policies">Removing the Recycle Bin in windows 10 though Group Policies</li>
  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Disable-Last-Login-in-windows-10-through-Active-Directory">Disable Last Login in windows 10 through Active Directory</li>
 </ul>
-Lab 06
-<ul>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Mapping-Drive-using-GPO">Mapping drove using GPO</li>
-</ul>
 Assessment 1
 <ul>
  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assessment-1">Assessment 1</li>
+</ul>
+Lab 06
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Mapping-Drive-using-GPO">Mapping drive using GPO</li>
 </ul>
 
 ### Net 150
