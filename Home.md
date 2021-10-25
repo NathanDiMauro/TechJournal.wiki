@@ -53,6 +53,8 @@ Lab 06
 Lab 07
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-DHCP-on-windows-server">Configure DHCP on windows server</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-an-Apache-Server">Install an Apache Server</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-http-and-https-to-firewall">Add http and https to firewall</li>
 </ul>
 
 ### Net 150
