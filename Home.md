@@ -50,6 +50,10 @@ Lab 06
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Mapping-Drive-using-GPO">Mapping drive using GPO</li>
 </ul>
+Lab 07
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-DHCP-on-windows-server">Configure DHCP on windows server</li>
+</ul>
 
 ### Net 150
 <ul>
