@@ -57,6 +57,10 @@ Lab 07
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-http-and-https-to-firewall">Add http and https to firewall</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Join-linux-machine-to-AD">Join Linux Machine to AD</li>
 </ul>
+Lab 08
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Bash-Scripting-Basics">Bash Scripting Basics</li>
+</ul>
 
 ### Net 150
 <ul>
