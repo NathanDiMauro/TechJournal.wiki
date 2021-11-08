@@ -28,7 +28,7 @@ Lab 03
 </ul>
 Lab 04
 <ul>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Secure-SSH-on-CentOS">Secure SSH on CentO</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Secure-SSH-on-CentOS">Secure SSH on CentOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/install-DHCP-on-CentOS">Install DHCP on CentOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/3-DHCP-Principals">3 DHCP Principals</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Setting-up-DHCP-on-Firewall">Setting up DHCP on Firewall</li>
