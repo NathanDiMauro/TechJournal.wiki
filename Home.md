@@ -61,6 +61,10 @@ Lab 08
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Bash-Scripting-Basics">Bash Scripting Basics</li>
 </ul>
+Assessment 2
+<ul>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assessment-2">Assessment 2</li>
+</ul>
 
 ### Net 150
 <ul>
