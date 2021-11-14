@@ -31,7 +31,7 @@
    * `cd /var/www/html`
    * `cp wp-config-sample.php wp-config.php`
    * `nano wp-config.php`
-   * Configure to the following
+   * Configure to the following:
 ```
     // ** MySQL settings - You can get this info from your web host ** //
     /** The name of the database for WordPress */
