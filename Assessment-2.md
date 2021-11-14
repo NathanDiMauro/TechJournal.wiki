@@ -9,8 +9,9 @@
    * [Install Apache](https://github.com/NathanDiMauro/TechJournal/wiki/Install-an-Apache-Server)
    * [Add HTTP to firewall](https://github.com/NathanDiMauro/TechJournal/wiki/Add-http-and-https-to-firewall)
 3. Configure blog server
-   #### Wordpress
+   #### [Wordpress](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
    ##### SQL set up
+   * `yum install mysql`
    * `mysql -u root -p`
    * `create DATABASE wordpress;`
    * `create user wordpressuser@localhost IDENTIFIED BY 'password';`
@@ -18,7 +19,15 @@
    * `FLUSH PRIVILEGES;`
    * `exit`
    ##### Install WordPress
-   * 
+   * `sudo yum install php-gd`
+   * `sudo service httpd restart`
+   * `cd ~`
+   * `wget http://wordpress.org/latest.tar.gz`
+   * `tar xzvf latest.tar.gz`
+   * `sudo rsync -avP ~/wordpress/ /var/www/html/`
+   * `mkdir /var/www/html/wp-content/uploads`
+   * `sudo chown -R apache:apache /var/www/html/*`
+   ##### Configure WordPress
 
    #### To do
    * Install a blog and a HTTP server
