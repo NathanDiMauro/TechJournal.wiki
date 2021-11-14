@@ -9,7 +9,18 @@
    * [Install Apache](https://github.com/NathanDiMauro/TechJournal/wiki/Install-an-Apache-Server)
    * [Add HTTP to firewall](https://github.com/NathanDiMauro/TechJournal/wiki/Add-http-and-https-to-firewall)
 3. Configure blog server
-   #### Todo
+   #### Wordpress
+   ##### SQL set up
+   * `mysql -u root -p`
+   * `create DATABASE wordpress;`
+   * `create user wordpressuser@localhost IDENTIFIED BY 'password';`
+   * `GRANT ALL PRIVILEGES ON wordpress.* TO wordpressuser@localhost IDENTIFIED BY 'password';`
+   * `FLUSH PRIVILEGES;`
+   * `exit`
+   ##### Install WordPress
+   * 
+
+   #### To do
    * Install a blog and a HTTP server
    * Adjust firewall to allow blog traffic 
    * Demonstrate a working blog
