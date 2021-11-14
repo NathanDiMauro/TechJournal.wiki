@@ -28,7 +28,21 @@
    * `mkdir /var/www/html/wp-content/uploads`
    * `sudo chown -R apache:apache /var/www/html/*`
    ##### Configure WordPress
+   * `cd /var/www/html`
+   * `cp wp-config-sample.php wp-config.php`
+   * `nano wp-config.php`
+   * Configure to the following
+```
+    // ** MySQL settings - You can get this info from your web host ** //
+    /** The name of the database for WordPress */
+    define('DB_NAME', 'wordpress');
 
+    /** MySQL database username */
+    define('DB_USER', 'wordpressuser');
+
+    /** MySQL database password */
+    define('DB_PASSWORD', 'password');
+```
    #### To do
    * Install a blog and a HTTP server
    * Adjust firewall to allow blog traffic 
