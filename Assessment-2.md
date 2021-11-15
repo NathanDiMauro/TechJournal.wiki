@@ -14,6 +14,7 @@
    * `yum install mariadb-server mariadb`
    * `systemctl start mariadb`
    * `systemctl enable mariadb`
+   * `mysql_secure_installation`
    * `mysql -u root -p`
    * `create DATABASE wordpress;`
    * `create user wordpressuser@localhost IDENTIFIED BY 'password';`
