@@ -43,6 +43,8 @@
     /** MySQL database password */
     define('DB_PASSWORD', 'password');
 ```
+   * on wks02 navigate to: http://blog01
+
    #### To do
    * Install a blog and a HTTP server
    * Adjust firewall to allow blog traffic 
