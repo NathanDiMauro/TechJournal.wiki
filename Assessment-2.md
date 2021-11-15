@@ -44,6 +44,7 @@
     define('DB_PASSWORD', 'password');
 ```
    * on wks02 navigate to: http://blog01
+   * configure through portal
 
    #### To do
    * Install a blog and a HTTP server
