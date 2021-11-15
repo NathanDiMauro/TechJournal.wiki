@@ -10,6 +10,8 @@
    * [Add HTTP to firewall](https://github.com/NathanDiMauro/TechJournal/wiki/Add-http-and-https-to-firewall)
 3. Configure blog server
    #### [Wordpress](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
+   #### [LampStack](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
+   #### [Upgrade PHP](https://unihost.com/help/how-to-update-php-centos-7/)
    ##### SQL set up
    * `yum install mariadb-server mariadb`
    * `systemctl start mariadb`
