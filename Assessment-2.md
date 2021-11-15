@@ -11,7 +11,9 @@
 3. Configure blog server
    #### [Wordpress](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
    ##### SQL set up
-   * `yum install mysql`
+   * `yum install mariadb-server mariadb`
+   * `systemctl start mariadb`
+   * `systemctl enable mariadb`
    * `mysql -u root -p`
    * `create DATABASE wordpress;`
    * `create user wordpressuser@localhost IDENTIFIED BY 'password';`
