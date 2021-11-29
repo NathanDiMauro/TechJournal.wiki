@@ -4,4 +4,4 @@
 4. Right click the user and select properties
 5. Select member of at the top of the window
 6. Select add
-7. Enter "{computername}/Administrators"
+7. Enter "Administrators"
