@@ -4,6 +4,12 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
      <li><a href=""></li> 
    -->
 ### Sec 350
+VyOS
+<ul>
+   <li><a href="">tmep</li>
+</ul>
+
+centOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a centOS firewall</li>
 </ul>
