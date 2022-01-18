@@ -7,11 +7,15 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
 VyOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-hostname-on-VyOS">Set hostname on VyOS</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-interface-on-VyOS">Set interface on VyOS</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-Gateway-on-VyOS">Set Gateway on VyOS</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-DNS-on-VyOS">Set DNS on VyOS</li>
+
 </ul>
 
 CentOS
 <ul>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a centOS firewall</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a CentOS firewall</li>
 </ul>
 
 ### Sys 255
