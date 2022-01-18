@@ -6,10 +6,10 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
 ### Sec 350
 VyOS
 <ul>
-   <li><a href="">tmep</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-hostname-on-VyOS">Set hostname on VyOS</li>
 </ul>
 
-centOS
+CentOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a centOS firewall</li>
 </ul>
