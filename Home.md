@@ -3,6 +3,10 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
  <!-- Add new link template
      <li><a href=""></li> 
    -->
+### Sec 350
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a centOS firewall</li>
+</ul>
 
 ### Sys 255
 Lab 01
