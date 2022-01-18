@@ -14,7 +14,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-DNS-forwarding-on-VyOS">Set up DNS forwarding on VyOS</li>
 </ul>
 
-rsyslog
+<li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/rsyslog">rsyslog</li>
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-rsyslog-host">Create rsyslog host</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-rsyslog-client">Create rsyslog client</li>
