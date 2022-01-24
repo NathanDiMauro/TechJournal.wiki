@@ -23,6 +23,7 @@ rsyslog
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-rsyslog-client">Create rsyslog client</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Verify-rsyslog-is-set-up-correctly">Verify rsyslog is set up correctly</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/log-authpriv-messages">log authpriv messages</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Custom-rsyslog-drop-in-file">Custom rsyslog drop in file</li>
 </ul>
 
 CentOS
