@@ -12,6 +12,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-DNS-on-VyOS">Set DNS on VyOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-NAT-on-VyOS">Set up NAT on VyOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-DNS-forwarding-on-VyOS">Set up DNS forwarding on VyOS</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Change-user-password-in-VyOS">Change user password on VyOS</li>
 </ul>
 
 rsyslog
