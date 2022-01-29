@@ -34,6 +34,7 @@ CentOS
 Graylog
 <ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Graylog-Installation">Install Graylog</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Log-Source">Configure Log Source</li>
 </ul>
 
 ### Sys 255
