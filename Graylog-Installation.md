@@ -80,3 +80,5 @@ sudo systemctl --type=service --state=active | grep graylog
 
 * ``$ sudo firewall-cmd --zone=public --add-port=9000/tcp --permanent``
 * ``$ sudo firewall-cmd --reload``
+
+## 5. <a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Log-Source">Configure Log Source
