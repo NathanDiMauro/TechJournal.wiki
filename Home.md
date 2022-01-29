@@ -31,6 +31,11 @@ CentOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a CentOS firewall</li>
 </ul>
 
+Graylog
+<ul>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Graylog-Installation">Install Graylog</li>
+</ul>
+
 ### Sys 255
 Lab 01
 <ul>
