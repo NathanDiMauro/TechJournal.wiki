@@ -16,6 +16,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-new-VyOS-user">Add new VyOS user</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Key-based-SSH-login">Key based SSH login</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Updating-VyOS">Updating VyOS</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-RIP-routing">Configuring RIP routing</li>
 </ul>
 
 rsyslog
