@@ -18,6 +18,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Updating-VyOS">Updating VyOS</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-RIP-routing">Configuring RIP routing</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-a-firewall-zone">Creating a firewall zone</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
 </ul>
 
 rsyslog
