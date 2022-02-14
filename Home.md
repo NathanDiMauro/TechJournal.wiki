@@ -21,6 +21,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Reconfiguring-SSH">Reconfigure SSH</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-Network-Time-Protocol">Allow Network Time Protocol</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-ssh-from-mgmt01-to-web01">Allow ssh from mgmt01 to webv01</li>
 </ul>
 
 rsyslog
