@@ -20,6 +20,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-a-firewall-zone">Creating a firewall zone</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw-mgmt">fw-mgmt week 5 config</li>
 </ul>
 
 rsyslog
