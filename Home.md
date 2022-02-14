@@ -20,6 +20,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-a-firewall-zone">Creating a firewall zone</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Reconfiguring-SSH">Reconfigure SSH</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-Network-Time-Protocol">Allow Network Time Protocol</li>
 </ul>
 
 rsyslog
