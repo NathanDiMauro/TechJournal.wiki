@@ -19,8 +19,6 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-RIP-routing">Configuring RIP routing</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-a-firewall-zone">Creating a firewall zone</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw-mgmt">fw-mgmt week 5 config</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Reconfiguring-SSH">Reconfigure SSH</li>
 </ul>
 
@@ -43,6 +41,12 @@ Graylog
 <ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Graylog-Installation">Install Graylog</li>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Log-Source">Configure Log Source</li>
+</ul>
+
+Configs
+<ul>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw-mgmt">fw-mgmt week 5 config</li>
 </ul>
 
 ### Sys 255
