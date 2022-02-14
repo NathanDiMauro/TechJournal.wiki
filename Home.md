@@ -19,7 +19,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configuring-RIP-routing">Configuring RIP routing</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Creating-a-firewall-zone">Creating a firewall zone</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-Firewall-Rule">Create Firewall Rule</li>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">Create Firewall Rule</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
 </ul>
 
 rsyslog
