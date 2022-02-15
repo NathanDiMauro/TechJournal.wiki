@@ -45,6 +45,10 @@ Graylog
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Log-Source">Configure Log Source</li>
 </ul>
 
+Windows<ul>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Windows-Time">Configure Windows Time</li>
+</ul>
+
 Configs
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
