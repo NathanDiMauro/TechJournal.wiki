@@ -22,7 +22,6 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Reconfiguring-SSH">Reconfigure SSH</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-Network-Time-Protocol">Allow Network Time Protocol</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-ssh-from-mgmt01-to-web01">Allow ssh from mgmt01 to webv01</li>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Sidecar">Configure Sidecar</li>
 </ul>
 
 rsyslog
@@ -45,6 +44,7 @@ Graylog
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Graylog-Installation">Install Graylog</li>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Log-Source">Configure Log Source</li>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Sidecar-Token">Sidecar Token</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Sidecar">Configure Sidecar</li>
 </ul>
 
 Windows<ul>
