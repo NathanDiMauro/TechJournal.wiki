@@ -4,7 +4,7 @@
 4. Fill in log source info
 5. Allow firewall access through log01
 ```
-sudo firewall-cmd --zone=public --add-port=1514/tcp --permanent``
+sudo firewall-cmd --zone=public --add-port=1514/tcp --permanent
 sudo firewall-cmd --reload
 ```
 6. Add port to client configuration </etc/rsyslog.d/sec350.conf>
