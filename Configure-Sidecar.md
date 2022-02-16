@@ -5,7 +5,7 @@
 
 ### Install side car via powershell
 ```
-wget https://github.com/Graylog2/collector-sidecar/releases/download/1.1.0/graylog_sidecar_installer_1.1.0-1.exe -o sidcar.exe
+wget https://github.com/Graylog2/collector-sidecar/releases/download/1.1.0/graylog_sidecar_installer_1.1.0-1.exe -o sidecar.exe
 ./sidecar.exe /S -SERVERURL=http://log01-nate:9000/api -APITOKEN=1q2t6t4467bahivtlom5lrtb824b9r0cfs42pmos9p6hbeijn01r
 ```
 
