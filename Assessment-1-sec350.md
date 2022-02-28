@@ -1,1 +1,2 @@
-1. [Install Nginx](https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx)
+1. [Setup edge01 by copying fw01 config](https://github.com/NathanDiMauro/TechJournal/wiki/Create-and-load-config-files)
+2. [Install Nginx](https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx)
