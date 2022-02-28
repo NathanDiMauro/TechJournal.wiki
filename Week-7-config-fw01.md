@@ -38,6 +38,13 @@ firewall {
                 address 172.16.50.3
             }
         }
+        rule 20 {
+            action accept
+            description "Allow jump to go to internet"
+            source {
+                address 172.16.50.4
+            }
+        }
     }
     name LAN-to-DMZ {
         default-action drop
@@ -55,6 +62,17 @@ firewall {
             action accept
             destination {
                 port 22
+            }
+            protocol tcp
+            source {
+                address 172.16.200.11
+            }
+        }
+        rule 30 {
+            action accept
+            description "Allow mgmt01 to naviagte to jump nginx"
+            destination {
+                port 80
             }
             protocol tcp
             source {
