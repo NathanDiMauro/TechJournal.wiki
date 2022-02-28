@@ -1,1 +1,1 @@
-1. 
+1. [Install Nginx](https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx)
