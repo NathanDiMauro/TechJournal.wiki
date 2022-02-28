@@ -2,3 +2,4 @@
    * [Most recent config](https://github.com/NathanDiMauro/TechJournal/wiki/Week-7-config-fw01)
 2. [Install Nginx](https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx)
 3. [Install DHCP on Ubuntu](https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-DHCP)
+4. [Passwordless ssh from windows to linux](https://github.com/NathanDiMauro/TechJournal/wiki/Setup-passwordless-ssh-connect-from-windows-to-linux)
