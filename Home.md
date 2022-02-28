@@ -54,7 +54,7 @@ Windows<ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Windows-Time">Configure Windows Time</li>
 </ul>
 
-Nginx
+Ubuntu
 <ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx">Install Nginx</li>
 </ul>
