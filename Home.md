@@ -53,6 +53,11 @@ Windows<ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Windows-Time">Configure Windows Time</li>
 </ul>
 
+Nginx
+<ul>
+  <li>< a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx">Install Nginx</li>
+</ul>
+
 Configs
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
