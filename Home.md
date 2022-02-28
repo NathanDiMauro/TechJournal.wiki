@@ -57,6 +57,7 @@ Configs
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw-mgmt">fw-mgmt week 5 config</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-7-config-fw01">fw01 week 7 config</li>
 </ul>
 
 ### Sys 255
