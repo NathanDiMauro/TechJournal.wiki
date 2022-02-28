@@ -57,6 +57,7 @@ Windows<ul>
 Ubuntu
 <ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx">Install Nginx</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-DHCP">Set up DHCP</li>
 </ul>
 
 Configs
