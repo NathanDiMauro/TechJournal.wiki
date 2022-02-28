@@ -15,3 +15,7 @@ subnet 172.16.150.2  netmask 255.255.255.0 {
  option domain-name-servers 172.16.150.3
 }
 ```
+3. Restart isc-dhcp-server
+```
+sudo systemctl restart isc-dhcp-server.service
+```
