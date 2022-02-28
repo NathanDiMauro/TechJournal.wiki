@@ -55,7 +55,7 @@ Windows<ul>
 
 Nginx
 <ul>
-  <li>< a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx">Install Nginx</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Nginx">Install Nginx</li>
 </ul>
 
 Configs
