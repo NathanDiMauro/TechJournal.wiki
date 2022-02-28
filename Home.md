@@ -4,6 +4,7 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
      <li><a href=""></li> 
    -->
 ### Sec 350
+<li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assessment-1-sec350">Assessment 1</li>
 VyOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-hostname-on-VyOS">Set hostname on VyOS</li>
