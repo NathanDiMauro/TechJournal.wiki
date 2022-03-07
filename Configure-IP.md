@@ -1,4 +1,4 @@
-1. `vim /etc/netplan/00-installer-config.yaml`
+1. `sudo vim /etc/netplan/00-installer-config.yaml`
 ```
 # This is the network config written by 'subquity'
 network:
