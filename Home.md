@@ -4,7 +4,9 @@ This is my Tech Journal to track everything I've done throughout my Cyber minor 
      <li><a href=""></li> 
    -->
 ### Sec 350
-<li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assessment-1-sec350">Assessment 1</li>
+<ul>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Assessment-1-sec350">Assessment 1</li>
+</ul>
 VyOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-hostname-on-VyOS">Set hostname on VyOS</li>
@@ -25,6 +27,7 @@ VyOS
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Allow-ssh-from-mgmt01-to-web01">Allow ssh from mgmt01 to webv01</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Port-forwarding">Port forwarding</li>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-and-load-config-files">Config File Management</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Wireguard-firewall-changes">Wireguard Firewall Changes</li>
 </ul>
 
 rsyslog
@@ -64,6 +67,7 @@ Ubuntu
 Wireguard
 <ul>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Wireguard">Install Wireguard</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Wireguard-firewall-changes">Wireguard Firewall Changes</li>
 </ul>
 
 Configs
