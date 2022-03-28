@@ -61,6 +61,11 @@ Ubuntu
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Set-up-DHCP">Set up DHCP</li>
 </ul>
 
+Wireguard
+<ul>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Install-Wireguard">Install Wireguard</li>
+</ul>
+
 Configs
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Week-5-Config-fw01">fw01 week 5 config</li>
