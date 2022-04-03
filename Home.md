@@ -43,7 +43,8 @@ rsyslog
 CentOS
 <ul>
    <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Add-port-to-firewall-centOS">Add port to a CentOS firewall</li>
-   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/CA">Create CA</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-CA">Create CA</li>
+   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Sign-CA">Sign CA</li>
 </ul>
 
 Graylog
