@@ -55,6 +55,8 @@ Graylog
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Sidecar-Token">Sidecar Token</li>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Configure-Sidecar">Configure Sidecar</li>
   <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-new-index">Create New Index</li>
+  <li><a href="https://github.com/NathanDiMauro/TechJournal/wiki/Create-New-Stream">Create New Stream</li>
+  <li><a href=""></li>
 </ul>
 
 Windows<ul>
